@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="signup-box">
+            <div class="headings">
+                <h1>Registration</h1>
+            </div>
+            <div class="signup-content">
+                <hr class="line">
+                <div class="input">
+                    <label for="username" id="input-key">Username</label>
+                    <input type="text" id="username" class="input-box">
+
+                </div>
+                <div class="input">
+                    <label for="email" id="input-key">Email</label>
+
+                    <input type="text" id="email" class="input-box">
+
+                </div>
+                <div class="input">
+                    <label for="password" id="input-key">Password</label>
+
+                    <input type="text" id="password" class="input-box">
+
+                </div>
+                <div class="input">
+                    <label for="gender" id="input-key">Gender</label>
+
+                    <input type="text" id="gender" class="input-box">
+                </div>
+
+            </div>
+            <div class="reg-btn">
+                <button onclick="validateDataAtSignup()">Register</button>
+                <p class="note">Already have account <a href="login.html">Login</a></p>
+
+            </div>
+            <div class="response">
+                <p id="res"></p>
+            </div>
+
+            <script src="script.js"></script>
+
+
+
+        </div>
+    </div>
+</body>
+
+</html>

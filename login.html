@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="signup-box">
+            <div class="headings">
+                <h1>Login</h1>
+            </div>
+            <div class="signup-content">
+                <hr class="line">
+                <div class="input">
+                    <label for="username" id="input-key">Username</label>
+                        <input type="text" id="username" class="input-box">
+
+                </div>
+                <div class="input">
+                    <label for="password" id="input-key">Password</label>
+
+                        <input type="text" id="password" class="input-box">
+
+                </div>
+            </div>
+            <div class="reg-btn">
+                <button onclick="validateDataAtLogin()" >Login</button>
+                <p class="note">New User? <a href="index.html">Register</a></p>
+
+            </div>
+            <div class="response">
+                <p id="res"></p>
+            </div>
+
+            <script src="script.js"></script>
+
+        </div>
+    </div>
+</body>
+
+</html>
